@@ -1,0 +1,8 @@
+{
+    "api_url": "https://gcli.ggchan.dev/v1",
+    "api_key": "gg-gcli-QcS6IXan3ixjgUUk13c1Hw4maVl5DR0zYOMOzmEDRdI",
+    "model": "gemini-3-flash-preview",
+    "font_size": 10,
+    "lang": "zh",
+    "theme": "dark"
+}
